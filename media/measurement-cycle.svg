@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="596" viewBox="0 0 1520 596"
+     role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" fill="#19191b">
+  <title id="title">2. Ультразвуковий далекомір – блок-схема</title>
+  <desc id="desc">Перемичка з’єднує вивід 3 U1 з виводом 2 U2. Вихід 3 U2 керує TRIG датчика та входами RST і LE трьох лічильників. Поки ECHO високий, елемент І пропускає такти U3 до лічильників.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="14" markerHeight="12"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 14 6 0 12Z" fill="#242427"/>
+    </marker>
+  </defs>
+
+  <rect width="1520" height="596" fill="#fff"/>
+  <text x="40" y="55" font-size="40" font-weight="700">2. Ультразвуковий далекомір – блок-схема</text>
+
+  <!-- Блоки в порядку проходження сигналів -->
+  <g stroke="#242427" stroke-width="3.5" fill="#fffbea">
+    <rect x="40" y="102" width="218" height="102" rx="12"/>
+    <rect x="362" y="102" width="218" height="102" rx="12"/>
+    <rect x="678" y="102" width="218" height="102" rx="12"/>
+    <rect x="678" y="326" width="218" height="102" rx="12" stroke="#e21d26" fill="#fff3f3"/>
+    <rect x="1024" y="214" width="136" height="102" rx="12"/>
+    <rect x="1282" y="211" width="198" height="122" rx="12"/>
+    <rect x="1282" y="430" width="198" height="102" rx="12"/>
+  </g>
+
+  <g text-anchor="middle" font-size="27" font-weight="700">
+    <text x="149" y="145">U1 · NE555</text>
+    <text x="471" y="145">U2 · NE555</text>
+    <text x="787" y="163" font-size="29">HC-SR04</text>
+    <text x="787" y="369">U3 · NE555</text>
+    <text x="1092" y="257">І</text>
+    <text x="1381" y="265" font-size="26">3 × CD40110</text>
+    <text x="1381" y="473" font-size="25">3 індикатори</text>
+  </g>
+  <g text-anchor="middle" font-size="23" fill="#393837">
+    <text x="149" y="180">Цикл запуску</text>
+    <text x="471" y="180">TRIG, RST і LE</text>
+    <text x="787" y="404">17,24 кГц</text>
+    <text x="1092" y="292">74HC08</text>
+    <text x="1381" y="301">0–399 см</text>
+    <text x="1381" y="508">5611AB · см</text>
+  </g>
+
+  <!-- Запуск, відбір тактів і передавання показу -->
+  <g fill="none" stroke="#242427" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M260 153 H360"/>
+    <path d="M582 153 H676"/>
+    <path d="M898 153 H960 V240 H1022"/>
+    <path d="M898 377 H960 V290 H1022"/>
+    <path d="M1162 265 H1280"/>
+    <path d="M1381 335 V428"/>
+    <g stroke-width="3" stroke-dasharray="11 8">
+      <path d="M520 206 V481 H1200 V293 H1280"/>
+      <path d="M420 206 V558 H1240 V319 H1280"/>
+    </g>
+  </g>
+  <g font-size="21" text-anchor="middle" fill="#34353a">
+    <text x="310" y="137">3 → 2</text>
+    <text x="629" y="137">TRIG</text>
+    <text x="944" y="137">ECHO</text>
+    <text x="944" y="407">CLK</text>
+    <text x="1221" y="249">COUNT</text>
+    <text x="835" y="465" font-size="23">RST – скидання</text>
+    <text x="835" y="542" font-size="23">LE – утримання показу під час скидання</text>
+  </g>
+</svg>

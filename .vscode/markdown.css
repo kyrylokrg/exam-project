@@ -1,0 +1,9 @@
+body.vscode-body { max-width: 940px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 54px) 70px; }
+body.vscode-body h1, body.vscode-body h2 { font-weight: 650; line-height: 1.25; letter-spacing: -.02em; }
+body.vscode-body h2 { margin-top: 1.7em; }
+body.vscode-body img { display: block; max-width: 100%; height: auto; margin: 12px auto; border-radius: 8px; }
+body.vscode-body table { display: block; overflow-x: auto; border-collapse: collapse; }
+body.vscode-body th, body.vscode-body td { padding: 9px 13px; border: 1px solid var(--vscode-textSeparator-foreground, #8886); }
+body.vscode-body th { background: var(--vscode-textBlockQuote-background, #80808018); }
+body.vscode-body td img { margin: 0; border-radius: 4px; }
+body.vscode-body a { text-underline-offset: .18em; }

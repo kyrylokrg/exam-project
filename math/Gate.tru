@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<truthTable>
+  <variables>
+    <variable name="ECHO"/>
+    <variable name="CLK"/>
+  </variables>
+  <results>
+    <result>
+      <name>Y</name>
+      <values class="de.neemann.digital.analyse.quinemc.BoolTableBoolArray">
+        <table>
+          <boolean>false</boolean>
+          <boolean>false</boolean>
+          <boolean>false</boolean>
+          <boolean>true</boolean>
+        </table>
+      </values>
+    </result>
+  </results>
+</truthTable>
